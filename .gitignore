@@ -1,0 +1,4 @@
+"__pycache__/
+scans/
+*.pyc
+" | Out-File -Encoding UTF8 .gitignore
